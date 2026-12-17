@@ -1,0 +1,12 @@
+{
+  "name": "receipt-ocr-expense-automation",
+  "type": "commonjs",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/",
+    "sync": "node scripts/sync-code.js",
+    "check": "node scripts/sync-code.js --check && node scripts/validate-workflows.js && node --test test/",
+    "samples": "node scripts/make-samples.js",
+    "eval": "node scripts/eval.js"
+  }
+}

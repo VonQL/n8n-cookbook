@@ -37,6 +37,10 @@ templates/
 - [Support ticket routing](templates/support-ticket-routing/): sends each support email to the right team, flags urgent ones and acknowledges the customer with a ticket number.
 - [Overdue invoice reminders](templates/overdue-invoice-reminders/): friendly, then firmer, reminders for unpaid invoices past their due date.
 
+## Projects
+
+- [Receipt OCR and expense automation](projects/receipt-ocr-expense-automation/): receipts emailed by staff are read (PDF text, Google Cloud Vision OCR or Claude vision), categorized, VAT-computed and logged to Google Sheets, with a weekly spend digest. Includes tests, sample receipts and a local Docker setup.
+
 ## Ideas
 
 See [docs/automation-ideas.md](docs/automation-ideas.md) for a backlog of office automations that would make good templates, with the ones already built marked.

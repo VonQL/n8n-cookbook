@@ -1,0 +1,9 @@
+CloudDesk
+INVOICE No. TL-1007
+2026-12-06
+
+Monthly SaaS subscription     49.00
+TOTAL USD 49.00
+
+*** SAMPLE FOR DEMO ONLY ***
+*** NOT A VALID INVOICE ***

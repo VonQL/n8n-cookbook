@@ -1,0 +1,12 @@
+Northbound Tollways
+VAT REG TIN 000-000-004-000
+E-RECEIPT No. TL-1004
+2026-12-04
+
+Expressway toll              224.00
+VATable sales 200.00
+VAT amount 24.00
+TOTAL PHP 224.00
+
+*** SAMPLE FOR DEMO ONLY ***
+*** NOT A VALID INVOICE ***

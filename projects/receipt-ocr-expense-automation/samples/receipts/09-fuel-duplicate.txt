@@ -1,0 +1,13 @@
+PetroLuz Fuels
+VAT REG TIN 000-000-001-000
+SALES INVOICE No. TL-1001
+2026-12-01
+
+Diesel 40.5 L              2,240.00
+Card
+VATable sales 2,000.00
+VAT amount 240.00
+TOTAL PHP 2,240.00
+
+*** SAMPLE FOR DEMO ONLY ***
+*** NOT A VALID INVOICE ***

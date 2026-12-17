@@ -1,0 +1,340 @@
+[
+  {
+    "id": "01-fuel-vat",
+    "route": "file",
+    "lines": [
+      "PetroLuz Fuels",
+      "VAT REG TIN 000-000-001-000",
+      "SALES INVOICE No. TL-1001",
+      "2026-12-01",
+      "",
+      "Diesel 40.5 L              2,240.00",
+      "Card",
+      "VATable sales 2,000.00",
+      "VAT amount 240.00",
+      "TOTAL PHP 2,240.00",
+      "",
+      "*** SAMPLE FOR DEMO ONLY ***",
+      "*** NOT A VALID INVOICE ***"
+    ],
+    "expected": {
+      "isReceipt": true,
+      "vendorName": "PetroLuz Fuels",
+      "receiptDate": "2026-12-01",
+      "totalCents": 224000,
+      "vatAmountCents": 24000,
+      "sellerVatStatus": "vat_registered",
+      "category": "FUEL",
+      "currency": "PHP"
+    }
+  },
+  {
+    "id": "02-carinderia-nonvat",
+    "route": "file",
+    "lines": [
+      "Kusina ni Aling Rosa",
+      "NON-VAT REG TIN 000-000-002-000",
+      "SALES INVOICE No. TL-1002",
+      "2026-12-02",
+      "",
+      "Staff meals 3 x 100.00       300.00",
+      "Cash",
+      "TOTAL PHP 300.00",
+      "",
+      "*** SAMPLE FOR DEMO ONLY ***",
+      "*** NOT A VALID INVOICE ***"
+    ],
+    "expected": {
+      "isReceipt": true,
+      "vendorName": "Kusina ni Aling Rosa",
+      "receiptDate": "2026-12-02",
+      "totalCents": 30000,
+      "vatAmountCents": null,
+      "sellerVatStatus": "non_vat",
+      "category": "MEALS_STAFF",
+      "currency": "PHP"
+    }
+  },
+  {
+    "id": "03-client-lunch-service-charge",
+    "route": "file",
+    "lines": [
+      "Casa Verde Restaurant",
+      "VAT REG TIN 000-000-003-000",
+      "SALES INVOICE No. TL-1003",
+      "2026-12-03",
+      "",
+      "Client lunch               1,120.00",
+      "Service charge 10%           112.00",
+      "VATable sales 1,000.00",
+      "VAT amount 120.00",
+      "TOTAL PHP 1,232.00",
+      "",
+      "*** SAMPLE FOR DEMO ONLY ***",
+      "*** NOT A VALID INVOICE ***"
+    ],
+    "expected": {
+      "isReceipt": true,
+      "vendorName": "Casa Verde Restaurant",
+      "receiptDate": "2026-12-03",
+      "totalCents": 123200,
+      "vatAmountCents": 12000,
+      "sellerVatStatus": "vat_registered",
+      "category": "MEALS_CLIENT",
+      "currency": "PHP"
+    }
+  },
+  {
+    "id": "04-toll-ereceipt",
+    "route": "email_body",
+    "lines": [
+      "Northbound Tollways",
+      "VAT REG TIN 000-000-004-000",
+      "E-RECEIPT No. TL-1004",
+      "2026-12-04",
+      "",
+      "Expressway toll              224.00",
+      "VATable sales 200.00",
+      "VAT amount 24.00",
+      "TOTAL PHP 224.00",
+      "",
+      "*** SAMPLE FOR DEMO ONLY ***",
+      "*** NOT A VALID INVOICE ***"
+    ],
+    "expected": {
+      "isReceipt": true,
+      "vendorName": "Northbound Tollways",
+      "receiptDate": "2026-12-04",
+      "totalCents": 22400,
+      "vatAmountCents": 2400,
+      "sellerVatStatus": "vat_registered",
+      "category": "TOLLS_PARKING",
+      "currency": "PHP"
+    }
+  },
+  {
+    "id": "05-auto-supply-line-items",
+    "route": "file",
+    "lines": [
+      "Bayani Hardware & Auto Supply",
+      "VAT REG TIN 000-000-005-000",
+      "SALES INVOICE No. TL-1005",
+      "2026-12-05",
+      "",
+      "Oil filter                   380.00",
+      "Engine oil                   900.00",
+      "Labor                        400.00",
+      "Buyer: Tala Logistics Inc.",
+      "Buyer TIN 000-000-999-000",
+      "VATable sales 1,500.00",
+      "VAT amount 180.00",
+      "TOTAL PHP 1,680.00",
+      "",
+      "*** SAMPLE FOR DEMO ONLY ***",
+      "*** NOT A VALID INVOICE ***"
+    ],
+    "expected": {
+      "isReceipt": true,
+      "vendorName": "Bayani Hardware & Auto Supply",
+      "receiptDate": "2026-12-05",
+      "totalCents": 168000,
+      "vatAmountCents": 18000,
+      "sellerVatStatus": "vat_registered",
+      "category": "VEHICLE_MAINT",
+      "currency": "PHP"
+    }
+  },
+  {
+    "id": "06-office-supplies-no-buyer-tin",
+    "route": "file",
+    "lines": [
+      "Papel Plus Office Depot",
+      "VAT REG TIN 000-000-006-000",
+      "SALES INVOICE No. TL-1006",
+      "2026-12-06",
+      "",
+      "Bond paper 5 x 250.00      1,250.00",
+      "VATable sales 1,116.07",
+      "VAT amount 133.93",
+      "TOTAL ₱1,250.00",
+      "",
+      "*** SAMPLE FOR DEMO ONLY ***",
+      "*** NOT A VALID INVOICE ***"
+    ],
+    "expected": {
+      "isReceipt": true,
+      "vendorName": "Papel Plus Office Depot",
+      "receiptDate": "2026-12-06",
+      "totalCents": 125000,
+      "vatAmountCents": 13393,
+      "sellerVatStatus": "vat_registered",
+      "category": "OFFICE_SUPPLIES",
+      "currency": "PHP"
+    }
+  },
+  {
+    "id": "07-saas-usd",
+    "route": "file",
+    "lines": [
+      "CloudDesk",
+      "INVOICE No. TL-1007",
+      "2026-12-06",
+      "",
+      "Monthly SaaS subscription     49.00",
+      "TOTAL USD 49.00",
+      "",
+      "*** SAMPLE FOR DEMO ONLY ***",
+      "*** NOT A VALID INVOICE ***"
+    ],
+    "expected": {
+      "isReceipt": true,
+      "vendorName": "CloudDesk",
+      "receiptDate": "2026-12-06",
+      "totalCents": 4900,
+      "vatAmountCents": null,
+      "sellerVatStatus": "unknown",
+      "category": "SOFTWARE",
+      "currency": "USD"
+    }
+  },
+  {
+    "id": "08-water-utility",
+    "route": "file",
+    "lines": [
+      "Lungsod Water District",
+      "VAT REG TIN 000-000-008-000",
+      "WATER BILL No. TL-1008",
+      "2026-11-30",
+      "",
+      "Water supply                 700.00",
+      "VAT-exempt sales             700.00",
+      "VATable sales 0.00",
+      "VAT amount 0.00",
+      "TOTAL PHP 700.00",
+      "",
+      "*** SAMPLE FOR DEMO ONLY ***",
+      "*** NOT A VALID INVOICE ***"
+    ],
+    "expected": {
+      "isReceipt": true,
+      "vendorName": "Lungsod Water District",
+      "receiptDate": "2026-11-30",
+      "totalCents": 70000,
+      "vatAmountCents": 0,
+      "sellerVatStatus": "vat_registered",
+      "category": "UTILITIES",
+      "currency": "PHP"
+    }
+  },
+  {
+    "id": "09-fuel-duplicate",
+    "route": "file",
+    "lines": [
+      "PetroLuz Fuels",
+      "VAT REG TIN 000-000-001-000",
+      "SALES INVOICE No. TL-1001",
+      "2026-12-01",
+      "",
+      "Diesel 40.5 L              2,240.00",
+      "Card",
+      "VATable sales 2,000.00",
+      "VAT amount 240.00",
+      "TOTAL PHP 2,240.00",
+      "",
+      "*** SAMPLE FOR DEMO ONLY ***",
+      "*** NOT A VALID INVOICE ***"
+    ],
+    "expected": {
+      "isReceipt": true,
+      "vendorName": "PetroLuz Fuels",
+      "receiptDate": "2026-12-01",
+      "totalCents": 224000,
+      "vatAmountCents": 24000,
+      "sellerVatStatus": "vat_registered",
+      "category": "FUEL",
+      "currency": "PHP"
+    }
+  },
+  {
+    "id": "10-quotation-not-receipt",
+    "route": "file",
+    "lines": [
+      "Bayani Hardware",
+      "QUOTATION No. TL-1010",
+      "2026-12-06",
+      "",
+      "Table (estimate only)        500.00",
+      "No payment made",
+      "TOTAL PHP 500.00",
+      "",
+      "*** SAMPLE FOR DEMO ONLY ***",
+      "*** NOT A VALID INVOICE ***"
+    ],
+    "expected": {
+      "isReceipt": false,
+      "vendorName": "Bayani Hardware",
+      "receiptDate": "2026-12-06",
+      "totalCents": 50000,
+      "vatAmountCents": null,
+      "sellerVatStatus": "unknown",
+      "category": "OTHER",
+      "currency": "PHP"
+    }
+  },
+  {
+    "id": "11-hotel-over-limit",
+    "route": "file",
+    "lines": [
+      "Hotel Marikit Cebu",
+      "VAT REG TIN 000-000-011-000",
+      "SALES INVOICE No. TL-1011",
+      "2026-12-06",
+      "",
+      "Room 2 nights x 6,300     12,600.00",
+      "VATable sales 11,250.00",
+      "VAT amount 1,350.00",
+      "TOTAL PHP 12,600.00",
+      "",
+      "*** SAMPLE FOR DEMO ONLY ***",
+      "*** NOT A VALID INVOICE ***"
+    ],
+    "expected": {
+      "isReceipt": true,
+      "vendorName": "Hotel Marikit Cebu",
+      "receiptDate": "2026-12-06",
+      "totalCents": 1260000,
+      "vatAmountCents": 135000,
+      "sellerVatStatus": "vat_registered",
+      "category": "TRAVEL_LODGING",
+      "currency": "PHP"
+    }
+  },
+  {
+    "id": "12-stale-receipt",
+    "route": "file",
+    "lines": [
+      "Casa Verde Restaurant",
+      "VAT REG TIN 000-000-012-000",
+      "SALES INVOICE No. TL-1012",
+      "2026-06-10",
+      "",
+      "Staff overtime meal          560.00",
+      "VATable sales 500.00",
+      "VAT amount 60.00",
+      "TOTAL PHP 560.00",
+      "",
+      "*** SAMPLE FOR DEMO ONLY ***",
+      "*** NOT A VALID INVOICE ***"
+    ],
+    "expected": {
+      "isReceipt": true,
+      "vendorName": "Casa Verde Restaurant",
+      "receiptDate": "2026-06-10",
+      "totalCents": 56000,
+      "vatAmountCents": 6000,
+      "sellerVatStatus": "vat_registered",
+      "category": "MEALS_STAFF",
+      "currency": "PHP"
+    }
+  }
+]

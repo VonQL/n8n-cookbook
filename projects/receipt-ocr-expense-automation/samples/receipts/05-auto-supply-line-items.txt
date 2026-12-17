@@ -1,0 +1,16 @@
+Bayani Hardware & Auto Supply
+VAT REG TIN 000-000-005-000
+SALES INVOICE No. TL-1005
+2026-12-05
+
+Oil filter                   380.00
+Engine oil                   900.00
+Labor                        400.00
+Buyer: Tala Logistics Inc.
+Buyer TIN 000-000-999-000
+VATable sales 1,500.00
+VAT amount 180.00
+TOTAL PHP 1,680.00
+
+*** SAMPLE FOR DEMO ONLY ***
+*** NOT A VALID INVOICE ***

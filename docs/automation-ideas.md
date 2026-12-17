@@ -39,6 +39,7 @@ Each idea lists the n8n nodes it would most likely use. These are starting point
 
 ## Documents and data
 
+- **✅ Built: [Receipt OCR and expense automation](../projects/receipt-ocr-expense-automation/).** Log emailed receipts in Google Sheets, check VAT and duplicates, and send a weekly spend digest.
 - **✅ Built: Invoice and receipt extraction.** See [invoice-receipt-pdf-to-sheets](../templates/invoice-receipt-pdf-to-sheets/). Pull invoice or receipt data from PDFs into a spreadsheet for expense reports.
   *Nodes:* Gmail Trigger or Google Drive Trigger, Extract from File (PDF), Anthropic (structured output), Google Sheets.
 - **✅ Built: Recurring reports.** See [recurring-sheets-report](../templates/recurring-sheets-report/). Generate weekly or monthly reports from Sheets or a database.

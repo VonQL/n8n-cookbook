@@ -1,0 +1,12 @@
+Papel Plus Office Depot
+VAT REG TIN 000-000-006-000
+SALES INVOICE No. TL-1006
+2026-12-06
+
+Bond paper 5 x 250.00      1,250.00
+VATable sales 1,116.07
+VAT amount 133.93
+TOTAL ₱1,250.00
+
+*** SAMPLE FOR DEMO ONLY ***
+*** NOT A VALID INVOICE ***

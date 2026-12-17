@@ -1,0 +1,12 @@
+Hotel Marikit Cebu
+VAT REG TIN 000-000-011-000
+SALES INVOICE No. TL-1011
+2026-12-06
+
+Room 2 nights x 6,300     12,600.00
+VATable sales 11,250.00
+VAT amount 1,350.00
+TOTAL PHP 12,600.00
+
+*** SAMPLE FOR DEMO ONLY ***
+*** NOT A VALID INVOICE ***

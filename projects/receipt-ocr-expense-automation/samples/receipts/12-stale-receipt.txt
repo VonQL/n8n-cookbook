@@ -1,0 +1,12 @@
+Casa Verde Restaurant
+VAT REG TIN 000-000-012-000
+SALES INVOICE No. TL-1012
+2026-06-10
+
+Staff overtime meal          560.00
+VATable sales 500.00
+VAT amount 60.00
+TOTAL PHP 560.00
+
+*** SAMPLE FOR DEMO ONLY ***
+*** NOT A VALID INVOICE ***

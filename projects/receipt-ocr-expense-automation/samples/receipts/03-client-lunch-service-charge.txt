@@ -1,0 +1,13 @@
+Casa Verde Restaurant
+VAT REG TIN 000-000-003-000
+SALES INVOICE No. TL-1003
+2026-12-03
+
+Client lunch               1,120.00
+Service charge 10%           112.00
+VATable sales 1,000.00
+VAT amount 120.00
+TOTAL PHP 1,232.00
+
+*** SAMPLE FOR DEMO ONLY ***
+*** NOT A VALID INVOICE ***
